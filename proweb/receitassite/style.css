@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{background-color: #f0f0f0;
+    font-family: "Comic Neue", cursive;
+    
+  font-weight: 400;
+
+}
+
+.header{
+    background-color: #ff6a28;
+    height: 65px;
+    text-align: center;
+    padding-top: 15px;
+}
+
+.banner{
+    background-image: url(./img/drmanha.jpg);    
+    background-position: center;
+    background-size:cover;
+    height: 300px;
+}
+
+.card{
+    
+    width: 600px;
+    margin: auto;
+    padding: 50px;
+    background-color: white;
+    margin-top: 50px;
+    border-radius: 5px;
+    font-weight: 400;
+}
+
+
+
+h1{
+    text-align: center;
+    font-weight: 400;
+    font-size: 20px;
+    color: #ff6a28;
+    margin-bottom: 20px;
+}
+
+li{
+    list-style-position: inside;
+    line-height: 35px;
+}
+
+ul{
+    margin-bottom: 40px;
+}
+
+a{
+    margin-top: 50px;
+    text-decoration: none;
+    background-color: #ff6a28;
+    color: white;
+    padding: 15;
+    font-weight: 400;
+    font-size: 20;
+    border-radius: 20px;
+    }
