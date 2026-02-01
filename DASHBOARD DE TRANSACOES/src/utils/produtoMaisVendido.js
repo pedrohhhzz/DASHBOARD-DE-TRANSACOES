@@ -28,3 +28,5 @@ for (const title in productSales) {
 
 return { bestSellingProduct, maxSales };
 }
+
+export { BestSellingProduct };

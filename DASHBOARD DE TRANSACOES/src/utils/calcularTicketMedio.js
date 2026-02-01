@@ -11,3 +11,4 @@ return TotalRevenue(carts) / carts.length;
 
 }
 
+export { MediumTicket };
